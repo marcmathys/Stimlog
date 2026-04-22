@@ -1,9 +1,9 @@
 pandas
 numpy
 pyarrow
+plotly
 hvplot
 datashader
 bokeh
 jupyter_bokeh
 jupyterlab
-panel
