@@ -1,5 +1,7 @@
 # Stimlog
 
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/marcmathys/Stimlog/HEAD?labpath=Stimlog.ipynb)
+
 Interactive viewer for long EKG / stimulation recordings captured at 20 kHz. The notebook loads a multi-million-sample trace and lets you pan and zoom all the way down to individual stimulation pulses without choking the browser.
 
 ## What's in here
