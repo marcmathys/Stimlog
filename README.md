@@ -14,7 +14,7 @@ Interactive viewer for long EKG / stimulation recordings captured at 20 kHz. The
 
 ### Run in the cloud (no install)
 
-Click the Binder link in the repository description. It takes 1-3 minutes to build the environment on first launch, then JupyterLab opens with the notebook ready to run. Press Shift+Enter through the cells.
+Click the Binder link in the repository description. It takes 3-5 minutes to build the environment on first launch, then JupyterLab opens with the notebook ready to run. Press Shift+Enter through the cells.
 
 ### Run locally
 
